@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/vngclinh/Finetune-VadCLIP",
+  "commit": "e8aa5271a4ea2a2591a2f421c7074a59f01b3dcb",
+  "sha256_lf": {
+    "src/model.py": "2735b50d9e855983b7e50b9d2ab9b759ee4569906ac1a3455a99e8a4652cbc25",
+    "src/clip/__init__.py": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+    "src/clip/clip.py": "c3f1c09abe0a0d9c429e0d47f2b8d4a4ec09dbd11eec3d7dd9846babd717e43b",
+    "src/clip/model.py": "7b40a72e75c659b9de2e53bdb25b51551fb11eeb2849b48865718375cf380dc1",
+    "src/clip/simple_tokenizer.py": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+    "src/clip/bpe_simple_vocab_16e6.txt.gz": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+    "src/utils/tools.py": "1f079853afdb5416525d1c6564a1d4cfc568d7e888ead9e628038a030ec11bb2",
+    "src/utils/layers.py": "5d04d34f0c42a3c3ce76bcba30c92ac7ee54f4bca4d1a742e43fbffbaaeba665",
+    "src/utils/dataset_augment.py": "4ad4032c3151ddfd0d93947fbe91d0ec318adfe94beb3476473f5bd3ae1a1a4a",
+    "src/utils/ucf_detectionMAP.py": "bedf98834dac3e178abc559e174aff6a0329421d2fbc1c3ee38a01a2f40f5e66",
+    "src/ucf_test_description.py": "ce4453c5d8a736cd412fab1585eca757d42c1ebc9494a2acf08460af77f61854",
+    "list/ucf_CLIP_rgb_relative.csv": "2330de4617de5a31f22216b21d90573acf8a8c9da7adb6e62117fa1c193e3cf6",
+    "list/ucf_CLIP_rgbtest_relative.csv": "0e12174031b769617b1232437f886f08e98ba8ecded0e90bedf34710dab6f7b9",
+    "list/Temporal_Anomaly_Annotation.txt": "82d581cd4685480ffda23eb0fe1bca441b672bfe99c457adca2df4cf4780c503",
+    "list/make_gt_ucf_relative.py": "a7fde2db9ffaa495de21ae9816a1964320f29fdbbd68e3d69564e1331d7d11ed",
+    "src/ucf_train_augment.py": "ffe6dd6ac7ccf87d9d25a6c2846acb0a7c067990e38055ed54fe5926d756408f"
+  }
+}

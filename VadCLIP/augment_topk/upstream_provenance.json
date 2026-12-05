@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/Belldenchoi/VadCLIP",
+  "commit": "e10e1a1a5745ff3f4cacfd781c72b26d7e0aaa57",
+  "path": "experiments/topk_variants",
+  "sha256_lf": {
+    "topk_pooling.py": "6ea1aaa4df9e7eac20b696e6276a4893a9f0413133bb652e5be199fc92cf5e76",
+    "temporal_smoothness.py": "7fb4c30d777c7a666c529cb713e5c3168de4f296dacc89ba44e4cc57b84fc9bb"
+  }
+}
